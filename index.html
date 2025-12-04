@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Landscape Guard</title>
+    <meta name="description" content="Landscape & Lighting">
+    <meta name="author" content="Micah Kariya">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.min.css">
+    
+    <!-- Google Font Stuff -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+    <!-- Fav Iconn Stuff -->
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16x16.png">
+    <link rel="manifest" href="images/site.webmanifest">
+
+</head>
+<body>
+    <div id="headerWrapper">
+        <header>
+            <a href="#"><img src="images/logo1x.png" alt="site logo" width="60" height="68" srcset="images/logo1x.png 1x, images/logo2x.png 2x, images/logo3x.png 3x"></a>
+            <div class="title-group">
+                <h1>Landscape Guard</h1>
+                <a class="phone" href="tel:+11234567890">Call: (123) 456-7890</a>
+            </div>
+            <button id="theButton"></button>
+        </header>
+    </div>
+    
+    <div id="navWrapper">
+        <nav>
+            <ul id="theNav">
+                <li class="active"><a href="#">Services</a></li>
+                <li class="parent"><a href="#">Clients</a>
+                    <ul>
+                        <li><a href="#">Residential</a></li>
+                        <li><a href="#">Commercial</a></li>
+                        <li><a href="#">Property Management</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Locations</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="mainWrapper">
+        <main>
+            <h1>Services</h1>
+            <!-- Slider main container -->
+            <div class="swiper">
+                <!-- Additional required wrapper -->
+                <div class="swiper-wrapper">
+                  <!-- Slides -->
+                    <div class="swiper-slide">
+                        <picture>
+                            <source srcset="images/sliderA-small.webp" media="(max-width: 400px)">
+                            <source srcset="images/sliderA-medium.webp" media="(max-width: 800px)">
+                            <img src="images/sliderA-large.webp" alt="slideerA" width="16" height="5">
+                        </picture>
+                        <div class="swiper-text">
+                            <h3>Seasonal Cleanup Made Easy</h3>
+                            <p>Fall leaves, storm debris, or spring refresh — we handle everything.</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <picture>
+                            <source srcset="images/sliderB-small.webp" media="(max-width: 400px)">
+                            <source srcset="images/sliderB-medium.webp" media="(max-width: 800px)">
+                            <img src="images/sliderB-large.webp" alt="slideerB" width="16" height="5">
+                        </picture>
+                        <div class="swiper-text">
+                            <h3>Keep Your Landscape Clean & Beautiful</h3>
+                            <p>Reliable cleanup services for homes and businesses.</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <picture>
+                            <source srcset="images/sliderC-small.webp" media="(max-width: 400px)">
+                            <source srcset="images/sliderC-medium.webp" media="(max-width: 800px)">
+                            <img src="images/sliderC-large.webp" alt="slideerC" width="16" height="5">
+                        </picture>
+                        <div class="swiper-text">
+                            <h3>Professional Lawn & Garden Maintenance</h3>
+                            <p>Consistent care that keeps your outdoor space looking its best.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- If we need pagination -->
+                <div class="swiper-pagination"></div>
+            </div>
+
+            <div class="services">
+                <section>
+                    <h2>Grass Cutting</h2>
+                    <img src="images/grasscutting.webp" width="400" height="250" alt="yard">
+                    <img src="images/grass.png" width="400" height="130" alt="mask">
+                </section>
+
+                <section>
+                    <h2>Junk Removal</h2>
+                    <img src="images/junkremoval.webp" width="400" height="250" alt="junk">
+                    <img src="images/flower-field.png" width="400" height="250" alt="mask">
+                </section>
+
+                <section>
+                    <h2>Tree tremming</h2>
+                    <img src="images/treetrimming.webp" width="400" height="250" alt="tree">
+                    <img src="images/grass.png" width="400" height="130" alt="mask">
+                </section>
+
+                <section>
+                    <h2>Mulch and Bark</h2>
+                    <img src="images/mulchandback.webp" width="400" height="250" alt="mulch">
+                    <img src="images/flower-field.png" width="400" height="90" alt="mask">
+                </section>
+            </div>
+
+            <div class="testimonials">
+                <section>
+                    <img src="images/John-Ramirez.webp" width="200" height="200" alt="John Ramirez">
+                    <p>"I was amazed at how Landscape Guard completely transformed my backyard. From the initial consultation to the final touches, their team was professional, friendly, and highly skilled. My yard now looks like something out of a magazine!"</p>
+                </section>
+                <section>
+                    <img src="images/David-Lee.webp" width="200" height="200" alt="David Lee">
+                    <p>"The crew at Landscape Guard went above and beyond to make my garden look incredible. They listened to my ideas, offered expert suggestions, and delivered top-quality work on schedule. I couldn’t be happier with the results!"</p>
+                </section>
+            </div>
+
+        </main>
+    </div>
+
+    <div id="footerWrapper">
+        <footer>
+            <p>&copy; <span id="year">x</span> &bull; Micah Kariya</p>
+        </footer>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/scripts.js"></script>
+</body>
+</html>

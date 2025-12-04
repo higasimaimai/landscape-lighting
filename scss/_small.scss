@@ -1,0 +1,183 @@
+/* Prevent adjustments of font size after orientation changes.  */
+html {
+    -moz-text-size-adjust: none;
+    -webkit-text-size-adjust: none;
+    text-size-adjust: none;
+    height: 100%;
+  }
+  
+  /*---- apply a natural box layout model to all elements -------*/
+  * {
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: $defaultFont;
+    font-weight: $normalWeight;
+    color: $fontColor;
+  }
+
+  #headerWrapper {
+    background-color: $primaryColor;
+  }
+
+  // medium.scss
+header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  column-gap: $gutter;
+  padding: 0.5rem $gutter;
+
+  img {
+    display: block;
+  }
+
+  .title-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    line-height: 1.1;
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: $boldWeight;
+      color: $fontColor;
+      margin: 5px 0;
+    }
+  }
+
+  .phone {
+    justify-self: end;
+    font-size: 14px;
+    font-weight: $boldWeight;
+    color: $accentColor;
+    text-decoration: underline 2px $accentColor;
+    border-radius: 6px;
+    margin: 0;
+  }
+}
+
+  #navWrapper {
+   background-color: $secondaryColor; 
+  }
+  nav {
+    ul {
+      padding: 0;
+      margin: 0 $gutter;
+    }
+    ul li {
+      list-style-type: none;
+    }
+    ul li a {
+      color: $fontColor;
+      text-decoration: none;
+      display: block;
+      padding: .8rem $gutter;
+    }
+    ul li.active a {
+      background-color: rgba(225,225,225,.8);
+      color: $primaryColor;
+      border-radius: 10px;
+    }
+  }
+
+  .swiper, .swiper img {
+    width: 100%;
+    height: auto;
+  }
+
+  .swiper-text {
+    position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 10px 15px;
+      color: $fontColor;
+      background: #ffffff;
+      background: linear-gradient(0deg, rgba(255, 255, 255, 1) 50%, rgba(255, 255, 255, 0) 100%);
+      h3{
+        margin: 0;
+        text-shadow: 0 0 2px white;
+      }
+      p{
+        text-shadow: 0 0 2px white;
+        margin: 0;
+        font-size: 14px;
+      }
+  }
+
+  div.services {
+    display: grid;
+    gap: $gutter;
+    padding: $gutter;
+    section{
+      background: $accentColor;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+      position: relative;
+      transition: transform .2s ease, box-shadow .2s ease;
+      &:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.16);
+      }
+      h2{
+        font-size: 1.4rem;
+        font-weight: $boldWeight;
+        color: $whiteColor;
+        margin: 1rem;
+      }
+      img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      img:last-child {
+        position: absolute;
+        bottom: 0;
+        left:0;
+        width: 100%;
+      }
+    }
+  }
+
+  div.testimonials {
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    section{
+      background-color: $secondaryColor;
+      padding: 1rem;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+      text-align: center;
+      img {
+        width: 100%;
+        height: auto;
+        clip-path: circle(50% at 50% 50%);
+        transition: transform 1s;
+        &:hover {transform: rotate(-15deg);}
+      }
+      p{
+      font-size: 0.95rem;
+      line-height: 1.45;
+      color: $fontColor;
+      margin-top: 0.5rem;
+      }
+    }
+  }
+
+  footer {
+    padding: 1rem $gutter;
+    background: $primaryColor;
+    p {
+        margin: 0;
+        font-weight: $normalWeight;
+        text-align: center;
+        color: $fontColor;
+    }
+  }
